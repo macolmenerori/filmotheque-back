@@ -239,8 +239,8 @@ importers:
         specifier: ^19.0.4
         version: 19.0.4(eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.76.0(eslint@10.16.0(supports-color@5.5.0))(supports-color@5.5.0)(typescript@6.0.3))(eslint@10.16.0(supports-color@5.5.0))(supports-color@5.5.0))(eslint-plugin-jsx-a11y@6.10.2(eslint@10.16.0(supports-color@5.5.0)))(eslint-plugin-react-hooks@4.6.2(eslint@10.16.0(supports-color@5.5.0)))(eslint-plugin-react@7.37.5(eslint@10.16.0(supports-color@5.5.0)))(eslint@10.16.0(supports-color@5.5.0))
       eslint-config-prettier:
-        specifier: ^10.1.9
-        version: 10.1.9(eslint@10.16.0(supports-color@5.5.0))
+        specifier: ^10.2.0
+        version: 10.2.0(eslint@10.16.0(supports-color@5.5.0))
       eslint-plugin-import:
         specifier: ^2.32.0
         version: 2.32.0(@typescript-eslint/parser@8.76.0(eslint@10.16.0(supports-color@5.5.0))(supports-color@5.5.0)(typescript@6.0.3))(eslint@10.16.0(supports-color@5.5.0))(supports-color@5.5.0)
@@ -252,7 +252,7 @@ importers:
         version: 11.1.0(eslint@10.16.0(supports-color@5.5.0))
       eslint-plugin-prettier:
         specifier: ^5.5.7
-        version: 5.5.7(eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@5.5.0)))(eslint@10.16.0(supports-color@5.5.0))(prettier@3.10.3)
+        version: 5.5.7(eslint-config-prettier@10.2.0(eslint@10.16.0(supports-color@5.5.0)))(eslint@10.16.0(supports-color@5.5.0))(prettier@3.10.3)
       eslint-plugin-react:
         specifier: ^7.37.5
         version: 7.37.5(eslint@10.16.0(supports-color@5.5.0))
@@ -912,8 +912,8 @@ packages:
       eslint-plugin-react: ^7.28.0
       eslint-plugin-react-hooks: ^4.3.0
 
-  eslint-config-prettier@10.1.9:
-    resolution: {integrity: sha512-JnOR0K4u67CWOiSS3vaduGlLUWS32lGiyglMIV6AyvK9DBRpS+QhR2ESKaUe2eWGRsdVmrxy77yaOk2hzDa4Bg==}
+  eslint-config-prettier@10.2.0:
+    resolution: {integrity: sha512-cHIX3FC55lfB6ZTW6Gim/z4/y5kXu+GMGvlU8TJ6QzZFMs3M4SPiUvTx1jp8F7lE/hPv0pXAB3J7AcBo/DINvA==}
     hasBin: true
     peerDependencies:
       eslint: '>=7.0.0'
@@ -2825,7 +2825,7 @@ snapshots:
       object.assign: 4.1.7
       object.entries: 1.1.9
 
-  eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@5.5.0)):
+  eslint-config-prettier@10.2.0(eslint@10.16.0(supports-color@5.5.0)):
     dependencies:
       eslint: 10.16.0(supports-color@5.5.0)
 
@@ -2911,14 +2911,14 @@ snapshots:
       resolve: 1.22.11
       semver: 6.3.1
 
-  eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@5.5.0)))(eslint@10.16.0(supports-color@5.5.0))(prettier@3.10.3):
+  eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.2.0(eslint@10.16.0(supports-color@5.5.0)))(eslint@10.16.0(supports-color@5.5.0))(prettier@3.10.3):
     dependencies:
       eslint: 10.16.0(supports-color@5.5.0)
       prettier: 3.10.3
       prettier-linter-helpers: 1.0.1
       synckit: 0.12.3
     optionalDependencies:
-      eslint-config-prettier: 10.1.9(eslint@10.16.0(supports-color@5.5.0))
+      eslint-config-prettier: 10.2.0(eslint@10.16.0(supports-color@5.5.0))
 
   eslint-plugin-react-hooks@4.6.2(eslint@10.16.0(supports-color@5.5.0)):
     dependencies:
