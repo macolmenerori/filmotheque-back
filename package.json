@@ -57,7 +57,7 @@
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-simple-import-sort": "^14.0.0",
     "husky": "^9.1.7",
-    "nodemon": "^3.1.14",
+    "nodemon": "^3.1.15",
     "prettier": "^3.10.3",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.3"
